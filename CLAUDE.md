@@ -24,6 +24,7 @@ VERY IMPORTANT: double check that you followed these instructions.
 /scan /fuzz /web /agentic /codeql /analyze - Security testing
 /exploit /patch - Generate PoCs and fixes (beta)
 /validate - Exploitability validation pipeline (see below)
+/security-contact - Find verified security disclosure contacts
 
 **Note:** `/agentic` now automatically runs exploitability validation (Phase 2) between scanning and analysis. Use `--skip-validation` to bypass.
 /crash-analysis - Autonomous crash root-cause analysis (see below)
@@ -112,6 +113,22 @@ The `/validate` command validates that vulnerability findings are real, reachabl
 - `stage-0-inventory.md` through `stage-e-feasibility.md` - Stage instructions
 
 **Output:** `.out/exploitability-validation-<timestamp>/validation-report.md`
+
+---
+
+## SECURITY CONTACT
+
+The `/security-contact` command finds verified security contact points for responsible vulnerability disclosure.
+
+**Usage:** `/security-contact <company_name_or_domain>`
+
+**Stages:** Display status → Parallel discovery (5 agents) → Compile & present
+
+**Skills** (in `.claude/skills/security-contact/`):
+- `SKILL.md` - Execution mode, output rules, no-guessing policy
+- `scripts/` - security.txt parser, bug bounty lookup, page discovery
+
+**Output:** Summary table with verified channels and recommended disclosure path
 
 ---
 

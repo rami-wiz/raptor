@@ -1,22 +1,22 @@
 ```text
-╔═══════════════════════════════════════════════════════════════════════════╗ 
+╔═══════════════════════════════════════════════════════════════════════════╗
 ║                                                                           ║
-║             ██████╗  █████╗ ██████╗ ████████╗ ██████╗ ██████╗             ║ 
-║             ██╔══██╗██╔══██╗██╔══██╗╚══██╔══╝██╔═══██╗██╔══██╗            ║ 
-║             ██████╔╝███████║██████╔╝   ██║   ██║   ██║██████╔╝            ║ 
-║             ██╔══██╗██╔══██║██╔═══╝    ██║   ██║   ██║██╔══██╗            ║ 
-║             ██║  ██║██║  ██║██║        ██║   ╚██████╔╝██║  ██║            ║ 
-║             ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝        ╚═╝    ╚═════╝ ╚═╝  ╚═╝            ║ 
-║                                                                           ║ 
+║             ██████╗  █████╗ ██████╗ ████████╗ ██████╗ ██████╗             ║
+║             ██╔══██╗██╔══██╗██╔══██╗╚══██╔══╝██╔═══██╗██╔══██╗            ║
+║             ██████╔╝███████║██████╔╝   ██║   ██║   ██║██████╔╝            ║
+║             ██╔══██╗██╔══██║██╔═══╝    ██║   ██║   ██║██╔══██╗            ║
+║             ██║  ██║██║  ██║██║        ██║   ╚██████╔╝██║  ██║            ║
+║             ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝        ╚═╝    ╚═════╝ ╚═╝  ╚═╝            ║
+║                                                                           ║
 ║             Autonomous Offensive/Defensive Research Framework             ║
 ║             Based on Claude Code - v1.0-beta                              ║
-║                                                                           ║ 
+║                                                                           ║
 ║             By Gadi Evron, Daniel Cuthbert                                ║
 ║                Thomas Dullien (Halvar Flake)                              ║
-║                Michael Bargury                                            ║ 
-║                John Cartwright                                            ║ 
-║                                                                           ║ 
-╚═══════════════════════════════════════════════════════════════════════════╝ 
+║                Michael Bargury                                            ║
+║                John Cartwright                                            ║
+║                                                                           ║
+╚═══════════════════════════════════════════════════════════════════════════╝
 
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣠⣤⣤⣀⣀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣾⣿⣿⠿⠿⠟
@@ -26,7 +26,7 @@
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣾⢿⣿⠟⠀⠸⣊⡽⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⡇⣿⡁⠀⠀⠀⠉⠁⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠻⠿⣿⣧⠀ Get them bugs.....⠀⠀⠀⠀⠀⠀⠀⠀
-                                                 
+
 ```
 
 # RAPTOR - Autonomous Offensive/Defensive Security Research Framework, based on Claude Code
@@ -285,6 +285,7 @@ docker build -f .devcontainer/Dockerfile -t raptor-devcontainer:latest .
 **Forensics & investigation:**
 ```
 /oss-forensics - Evidence-backed forensic investigation for public GitHub repositories
+/security-contact - Find verified security disclosure contacts for organizations
 ```
 
 **Development & testing:**
